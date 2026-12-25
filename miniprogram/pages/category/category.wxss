@@ -1,0 +1,5 @@
+.tabs { display: flex; background: white; white-space: nowrap; overflow-x: auto; }
+.tab { padding: 30rpx 40rpx; font-size: 28rpx; }
+.tab.active { color: #07c160; border-bottom: 4rpx solid #07c160; }
+.service-list { padding: 20rpx; }
+.service-card { background: white; border-radius: 16rpx; padding: 30rpx; margin-bottom: 20rpx; display: flex; justify-content: space-between; }

@@ -1,0 +1,9 @@
+<view class="container">
+  <view class="card" wx:if="{{!loading}}">
+    <text class="title">💪 家务体力消耗评估</text>
+    <text>预估消耗：{{burden.kcal}} 千卡</text>
+    <text>建议：{{burden.suggestion}}</text>
+    <text>最长连续保洁时间：{{burden.max_duration_min}} 分钟</text>
+  </view>
+  <view wx:else>加载中...</view>
+</view>

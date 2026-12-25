@@ -1,0 +1,5 @@
+<view class="container">
+  <view class="card">常见问题：如何预约？</view>
+  <view class="card">收费标准：按小时/按面积</view>
+  <view class="card">AI功能说明：空间负荷、情绪筛查、损耗预判</view>
+</view>

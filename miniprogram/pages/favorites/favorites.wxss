@@ -1,0 +1,2 @@
+.fav-item { background: white; padding: 30rpx; margin-bottom: 20rpx; border-radius: 16rpx; display: flex; justify-content: space-between; align-items: center; }
+.empty { text-align: center; padding: 100rpx; color: #999; }

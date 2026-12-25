@@ -1,0 +1,11 @@
+<view>
+  <view class="tabs">
+    <view wx:for="{{categories}}" wx:key="id" class="tab {{currentIndex==index?'active':''}}" bindtap="onTabClick" data-index="{{index}}">{{item.name}}</view>
+  </view>
+  <view class="service-list">
+    <view wx:for="{{currentServices}}" wx:key="id" class="service-card" bindtap="goDetail" data-id="{{item.id}}">
+      <text>{{item.name}}</text>
+      <text>¥{{item.price}}起</text>
+    </view>
+  </view>
+</view>

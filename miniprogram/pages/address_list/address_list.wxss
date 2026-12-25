@@ -1,0 +1,21 @@
+.address-item {
+  background: white;
+  margin-bottom: 20rpx;
+  padding: 30rpx;
+  border-radius: 16rpx;
+}
+.addr-info text {
+  display: block;
+  margin-bottom: 10rpx;
+}
+.default-tag {
+  color: #07c160;
+  font-size: 24rpx;
+}
+.addr-actions {
+  display: flex;
+  margin-top: 20rpx;
+}
+.addr-actions button {
+  margin-right: 20rpx;
+}

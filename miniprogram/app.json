@@ -1,0 +1,50 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/service_detail/service_detail",
+    "pages/booking/booking",
+    "pages/ar_marker/ar_marker",
+    "pages/orders/orders",
+    "pages/user/user",
+    "pages/address_list/address_list",
+    "pages/address_edit/address_edit",
+    "pages/favorites/favorites",
+    "pages/cleaner/cleaner",
+    "pages/house_health/house_health",
+    "pages/schedule/schedule",
+    "pages/room_recognition/room_recognition",
+    "pages/help/help",
+    "pages/about/about"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#07c160",
+    "navigationBarTitleText": "AI智能家政",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f8f8f8"
+  },
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#07c160",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "images/home.png",
+        "selectedIconPath": "images/home_selected.png"
+      },
+      {
+        "pagePath": "pages/orders/orders",
+        "text": "订单",
+        "iconPath": "images/order.png",
+        "selectedIconPath": "images/order_selected.png"
+      },
+      {
+        "pagePath": "pages/user/user",
+        "text": "我的",
+        "iconPath": "images/user.png",
+        "selectedIconPath": "images/user_selected.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

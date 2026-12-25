@@ -1,0 +1,8 @@
+<view class="container">
+  <view class="card">
+    <text class="title">⏰ 错峰保洁建议</text>
+    <text>最优上门时间：{{bestStart}} - {{bestEnd}}</text>
+    <text>避开家人休息与外出时段</text>
+  </view>
+  <button class="btn-primary" bindtap="addMember">➕ 添加家庭成员作息</button>
+</view>

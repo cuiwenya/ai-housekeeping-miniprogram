@@ -1,0 +1,8 @@
+<view class="container">
+  <view class="card"><text class="title">{{service.name}}</text><text>服务时长：{{service.duration}}</text><text>适用户型：{{service.area}}</text><text>工作内容：{{service.content}}</text></view>
+  <view class="card"><text class="title">套餐选择</text><view class="package-item" wx:for="{{packages}}" wx:key="id" bindtap="selectPackage" data-index="{{index}}"><radio checked="{{selectedPackage==index}}"/><text>{{item.name}} ¥{{item.price}}</text><text class="desc">{{item.desc}}</text></view></view>
+  <view class="card"><text class="title">服务人员</text><view class="staff-item" wx:for="{{staff}}" wx:key="name"><image class="staff-avatar" src="/images/staff.jpg"></image><view><text>{{item.name}}</text><text>⭐ {{item.stars}}</text><text>{{item.desc}}</text></view></view></view>
+  <button class="btn-primary" bindtap="goBooking">立即预约</button>
+  <button bindtap="showTerms">服务须知</button>
+  <modal wx:if="{{showAgreement}}" title="服务须知" hidden="{{!showAgreement}}" bindcancel="hideModal" bindconfirm="hideModal">1. 提前24小时预约；2. 损坏赔偿；3. 不满意投诉。</modal>
+</view>

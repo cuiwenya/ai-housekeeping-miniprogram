@@ -1,0 +1,10 @@
+<view class="container">
+  <view wx:for="{{list}}" wx:key="id" class="fav-item">
+    <text>{{item.name}} ¥{{item.price}}</text>
+    <view>
+      <button size="mini" bindtap="remove" data-id="{{item.id}}">取消</button>
+      <button size="mini" bindtap="goDetail" data-id="{{item.id}}">下单</button>
+    </view>
+  </view>
+  <view wx:if="{{list.length===0}}" class="empty">暂无收藏</view>
+</view>

@@ -1,0 +1,2 @@
+.total { text-align: right; font-size: 32rpx; font-weight: bold; color: #f56c6c; margin: 30rpx 0; }
+input, picker, textarea { margin: 20rpx 0; padding: 20rpx; background: #f8f8f8; border-radius: 10rpx; }

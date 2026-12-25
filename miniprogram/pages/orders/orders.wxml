@@ -1,0 +1,30 @@
+<view class="tabs">
+  <view class="tab {{currentTab==0?'active':''}}" bindtap="onTabChange" data-index="0">全部</view>
+  <view class="tab {{currentTab==1?'active':''}}" bindtap="onTabChange" data-index="1">待付款</view>
+  <view class="tab {{currentTab==2?'active':''}}" bindtap="onTabChange" data-index="2">待服务</view>
+  <view class="tab {{currentTab==3?'active':''}}" bindtap="onTabChange" data-index="3">已完成</view>
+  <view class="tab {{currentTab==4?'active':''}}" bindtap="onTabChange" data-index="4">已取消</view>
+</view>
+
+<view class="order-list">
+  <block wx:for="{{orders}}" wx:key="id">
+    <!-- 只显示有效订单 -->
+    <view wx:if="{{item.serviceName}}" class="order-card">
+      <view class="order-header">
+        <text>{{item.serviceName}}</text>
+        <text>{{item.statusText}}</text>
+      </view>
+      <view class="order-info">
+        <text>时间：{{item.date}} {{item.timeSlot}}</text>
+        <text>联系人：{{item.contactName}} {{item.contactPhone}}</text>
+        <text>金额：¥{{item.price}}</text>
+        <text wx:if="{{item.remark}}">备注：{{item.remark}}</text>
+      </view>
+      <view class="order-actions">
+        <button wx:if="{{item.status === 'pending'}}" size="mini" bindtap="cancelOrder" data-id="{{item.id}}">取消订单</button>
+        <button size="mini" bindtap="viewDetail" data-order="{{item}}">查看详情</button>
+      </view>
+    </view>
+  </block>
+  <view wx:if="{{orders.length === 0}}" class="empty">暂无订单</view>
+</view>

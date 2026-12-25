@@ -1,0 +1,12 @@
+<view class="container">
+  <input placeholder="姓名" data-field="name" bindinput="onInput" value="{{name}}"/>
+  <input placeholder="手机号" data-field="phone" bindinput="onInput" value="{{phone}}"/>
+  <input placeholder="省份" data-field="province" bindinput="onInput" value="{{province}}"/>
+  <input placeholder="城市" data-field="city" bindinput="onInput" value="{{city}}"/>
+  <input placeholder="区/县" data-field="district" bindinput="onInput" value="{{district}}"/>
+  <input placeholder="详细地址" data-field="detail" bindinput="onInput" value="{{detail}}"/>
+  <label>
+    <checkbox checked="{{isDefault}}" bindtap="toggleDefault"/> 设为默认地址
+  </label>
+  <button class="btn-primary" bindtap="save">保存</button>
+</view>

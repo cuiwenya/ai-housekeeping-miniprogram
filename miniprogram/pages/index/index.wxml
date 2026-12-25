@@ -1,0 +1,42 @@
+<view class="container">
+ 
+
+  <!-- AI负荷展示 -->
+  <view class="card ai-card">
+    <text class="ai-title">🤖 AI空间负荷预测</text>
+    <text>脏污生成速度: {{dirtyRate}} 单位/小时</text>
+    <text>推荐保洁频次: {{recommendFreq}}</text>
+    <text>动态包月价: ¥{{monthlyPrice}}</text>
+  </view>
+
+  <!-- 服务分类 -->
+  <view class="grid-cat">
+    <view class="cat-item" wx:for="{{categories}}" wx:key="id" bindtap="goCategory" data-id="{{item.serviceId}}">
+      <text class="cat-icon">{{item.icon}}</text>
+      <text class="cat-name">{{item.name}}</text>
+    </view>
+  </view>
+
+  <!-- 公告 -->
+  <view class="notice"><text>📢 {{notice}}</text></view>
+
+  <!-- 推荐服务 -->
+  <view class="section-title">🔥 热门推荐</view>
+  <view class="rec-list">
+    <view class="rec-card" wx:for="{{recommendServices}}" wx:key="id" bindtap="goServiceDetail" data-id="{{item.id}}">
+      <text class="rec-name">{{item.name}}</text>
+      <text class="rec-desc">{{item.desc}}</text>
+      <view class="price">
+        <text class="current">¥{{item.price}}</text>
+        <text class="original">¥{{item.originalPrice}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 快捷入口 -->
+  <view class="quick-entry">
+    <view class="entry-item" bindtap="goARMarker">📷 AR标记下单</view>
+    <view class="entry-item" bindtap="goOrders">📋 我的订单</view>
+    <view class="entry-item" bindtap="callService">📞 联系客服</view>
+  </view>
+</view>

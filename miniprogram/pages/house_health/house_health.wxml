@@ -1,0 +1,7 @@
+<view class="container">
+  <button bindtap="takePhoto">📸 拍照检测损耗</button>
+  <view class="card" wx:if="{{risk}}">
+    <text>风险：{{risk}}</text>
+    <text>建议：{{suggestion}}</text>
+  </view>
+</view>

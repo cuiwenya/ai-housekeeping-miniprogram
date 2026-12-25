@@ -1,0 +1,30 @@
+<view class="container">
+  <view class="card">
+    <text>服务：{{service.name}}</text>
+    <text>套餐：{{package.name}} ¥{{package.price}}</text>
+  </view>
+
+  <view class="card">
+    <text>选择日期</text>
+    <picker mode="date" bindchange="bindDate">
+      <view>{{date || '请选择'}}</view>
+    </picker>
+    <text>时间段</text>
+    <picker mode="selector" range="{{timeOptions}}" bindchange="bindTime">
+      <view>{{timeSlot || '请选择'}}</view>
+    </picker>
+  </view>
+
+  <view class="card">
+    <text>联系人</text>
+    <input placeholder="姓名" bindinput="bindName" value="{{contactName}}"/>
+    <input placeholder="手机号" bindinput="bindPhone" value="{{phone}}"/>
+  </view>
+
+  <view class="card">
+    <textarea placeholder="特殊要求（如宠物、易碎品）" bindinput="bindRemark"></textarea>
+  </view>
+
+  <view class="total">合计：¥{{totalPrice}}</view>
+  <button class="btn-primary" bindtap="submitOrder">提交订单</button>
+</view>

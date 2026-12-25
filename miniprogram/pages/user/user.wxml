@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="card user-info">
+    <image class="avatar" src="{{userInfo.avatarUrl || '/images/default_avatar.png'}}"></image>
+    <text>{{userInfo.nickname}}</text>
+    <text>{{userInfo.phone || '点击绑定手机号'}}</text>
+  </view>
+  <view class="card">
+    <view class="menu-item" bindtap="uploadLightTask">📷 轻家务积分（AI验证）  当前积分：{{points}}</view>
+    <view class="menu-item" bindtap="goOrders">📋 我的订单</view>
+    <view class="menu-item" bindtap="goAddress">📍 地址管理</view>
+    <view class="menu-item" bindtap="goFavorites">❤️ 我的收藏</view>
+    <view class="menu-item" bindtap="goCleaner">😊 保洁员情绪/信用（AI）</view>
+    <view class="menu-item" bindtap="goHouseHealth">🏠 家居损耗预判（AI）</view>
+    <view class="menu-item" bindtap="goSchedule">⏰ 作息错峰（AI）</view>
+    <view class="menu-item" bindtap="goRoomRecog">🔍 AI房间识别</view>
+    <view class="menu-item" bindtap="goHelp">❓ 帮助中心</view>
+    <view class="menu-item" bindtap="goAbout">ℹ️ 关于我们</view>
+  </view>
+</view>

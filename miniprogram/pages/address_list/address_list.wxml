@@ -1,0 +1,15 @@
+<view class="container">
+  <button class="btn-primary" bindtap="addAddress">新增地址</button>
+  <view class="address-item" wx:for="{{list}}" wx:key="id">
+    <view class="addr-info">
+      <text>{{item.name}} {{item.phone}}</text>
+      <text>{{item.fullAddress}}</text>
+      <text wx:if="{{item.isDefault}}" class="default-tag">默认</text>
+    </view>
+    <view class="addr-actions">
+      <button size="mini" bindtap="setDefault" data-id="{{item.id}}">设为默认</button>
+      <button size="mini" bindtap="editAddress" data-id="{{item.id}}">编辑</button>
+      <button size="mini" bindtap="deleteAddress" data-id="{{item.id}}">删除</button>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,7 @@
+<view class="container">
+  <view class="card">
+    <text>情绪筛查结果：{{emotionPass === true ? '通过' : (emotionPass === false ? '不通过' : '检测中')}}</text>
+    <text>邻里信用分：{{neighborhoodScore}}</text>
+    <text wx:if="{{neighborhoodScore < 60}}">该保洁员不适合本小区</text>
+  </view>
+</view>

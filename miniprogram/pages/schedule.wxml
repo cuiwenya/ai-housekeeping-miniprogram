@@ -1,0 +1,6 @@
+<view class="container">
+  <view class="card">
+    <text>最优保洁时间：{{bestStart}} - {{bestEnd}}</text>
+    <text>避开家人休息与外出时段</text>
+  </view>
+</view>
